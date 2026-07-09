@@ -1,7 +1,11 @@
 {
-  "title": "Sweepstakes Casino Complaint Index & First-Hand Payout Study",
+  "title": "Sweepstakes Casino Complaints & Payouts",
   "id": "bonusbandit/sweepstakes-casino-complaint-index-payout-study",
-  "licenses": [{ "name": "CC-BY-4.0" }],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
   "subtitle": "120 operators' Trustpilot complaint shares + real-money payout outcomes from bonusbandit.win",
   "description": "See README.md. Complaint index: share of 1-2 star reviews per operator over a 10-review floor, from 586k+ public Trustpilot reviews. Payout study: per-operator aggregates of real deposits and documented redemptions (delivered means the money landed; pending is never counted as paid). CC BY 4.0, attribution to bonusbandit.win."
 }
