@@ -1,0 +1,37 @@
+{
+  "rtp": 0.96,
+  "players": 100000,
+  "spins_each": 1000,
+  "average_return": 0.9586,
+  "median_return": 0.7095,
+  "share_below_rtp": 0.7418,
+  "share_ahead": 0.253,
+  "p10": 0.5585,
+  "p90": 1.7185,
+  "jackpot_share_of_rtp": 0.2969,
+  "jackpot_one_in": 3509,
+  "chance_hit_jackpot_in_1000": 0.248,
+  "chance_any_loss_spin": 0.5878,
+  "by_session_length": {
+    "100": {
+      "median": 0.59,
+      "share_ahead": 0.1316
+    },
+    "1000": {
+      "median": 0.7125,
+      "share_ahead": 0.257
+    },
+    "10000": {
+      "median": 0.9498,
+      "share_ahead": 0.3723
+    },
+    "100000": {
+      "median": 0.9588,
+      "share_ahead": 0.225
+    },
+    "1000000": {
+      "median": 0.9599,
+      "share_ahead": 0.0115
+    }
+  }
+}
